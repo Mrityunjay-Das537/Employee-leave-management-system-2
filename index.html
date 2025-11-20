@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leave Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Login Page -->
+    <div id="login-page" class="login-container">
+        <h2>Login</h2>
+        <input type="email" id="email" placeholder="Enter Email">
+        <input type="password" id="password" placeholder="Enter Password">
+        <button onclick="login()">Login</button>
+    </div>
+
+    <!-- Popup Message -->
+    <div id="popup" class="popup"></div>
+
+    <!-- Dashboard Heading & Navbar -->
+    <div id="dashboard-heading" class="dashboard-heading" style="display: none;">Dashboard</div>
+    <div id="navbar" class="navbar" style="display: none;">
+        <a href="#" onclick="showSection('pending')">Pending Work</a>
+        <a href="#" onclick="showSection('attendance')">Attendance</a>
+        <a href="#" onclick="showSection('leave')">Request for Leave</a>
+    </div>
+
+    <!-- Dashboard Sections -->
+    <div id="dashboard" class="container" style="display: none;">
+        <!-- Pending Work -->
+        <div id="pending" class="section">
+            <h2>Pending Work</h2>
+            <ul id="pending-list"></ul>
+        </div>
+
+        <!-- Attendance -->
+        <div id="attendance" class="section" style="display:none;">
+            <h2>Attendance Details</h2>
+            <table id="attendance-table">
+                <tr><th>Month</th><th>Days Present</th><th>Days Absent</th><th>Percentage</th></tr>
+            </table>
+        </div>
+
+        <!-- Leave Request Form -->
+        <div id="leave" class="section" style="display:none;">
+            <h2>Leave Request Form</h2>
+            <input type="text" id="leave-type" placeholder="Leave Type">
+            <input type="date" id="start-date">
+            <input type="date" id="end-date">
+            <textarea id="reason" placeholder="Reason for Leave"></textarea>
+            <textarea id="address" placeholder="Your Address"></textarea>
+            <input type="text" id="contact-number" placeholder="Contact Number">
+            <button onclick="submitLeave()">Submit Request</button>
+        </div>
+    </div>
+
+    <!-- Loading Animation -->
+    <div id="loading" class="loading"></div>
+
+    <!-- Leave Approved / Rejected Message -->
+    <div id="leave-approved" class="leave-approved">✔ Leave Approved</div>
+    <div id="leave-rejected" class="leave-rejected">❌ Leave Rejected</div>
+
+    <script src="script.js"></script>
+</body>
+</html>

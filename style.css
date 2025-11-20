@@ -1,0 +1,184 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #c9d6ff, #e2e2e2);
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Login Page */
+.login-container {
+    margin-top: 100px;
+    background: white;
+    padding: 30px;
+    width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px gray;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.login-container input {
+    display: block;
+    width: 90%;
+    margin: 10px auto;
+    padding: 10px;
+}
+
+.login-container button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.popup {
+    display: none;
+    background: rgba(0,0,0,0.8);
+    color: white;
+    padding: 15px;
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 8px;
+}
+
+/* Dashboard Heading */
+.dashboard-heading {
+    font-size: 24px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+/* Navbar */
+.navbar {
+    background: #333;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+}
+
+.navbar a:hover {
+    background: #007bff;
+}
+
+/* Container */
+.container {
+    margin: 30px auto;
+    background: white;
+    width: 80%;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px gray;
+}
+
+/* Sections */
+.section {
+    display: none;
+}
+
+.section h2 {
+    color: #007bff;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    background: #f2f2f2;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+/* Attendance Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid gray;
+}
+
+th, td {
+    padding: 10px;
+}
+
+/* Form */
+input, textarea {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid gray;
+}
+
+button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+/* Animations */
+.loading {
+    display: none;
+    width: 60px;
+    height: 60px;
+    border: 6px solid #ccc;
+    border-top-color: #007bff;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+@keyframes spin {
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+.leave-approved, .leave-rejected {
+    display: none;
+    font-size: 22px;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-weight: bold;
+    padding: 15px 25px;
+    border-radius: 10px;
+}
+
+.leave-approved {
+    background: #28a745;
+    color: white;
+}
+
+.leave-rejected {
+    background: #dc3545;
+    color: white;
+}
